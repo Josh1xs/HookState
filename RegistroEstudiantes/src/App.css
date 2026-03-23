@@ -1,0 +1,41 @@
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  width: 500px;
+  border-radius: 4px;
+}
+
+.custom-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #d1d1d1;
+  border: none;
+  border-radius: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3b82f6; /* Azul del botón Agregar */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.item-estudiante {
+  background-color: #d1d1d1;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+}
